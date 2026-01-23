@@ -24,6 +24,62 @@ This repository contains learning materials, scripts, and practical examples of
 <b>Shell Script Programming</b>. The focus is on automation, operating systems,
 and system administration in Unix/Linux environments.
 </p>
+<h2>🔬 Research Group Overview</h2>
+
+<p>
+This research group focuses on the development, implementation, and evaluation of
+<strong>computer network technologies and cybersecurity</strong>. The research is directed
+toward innovative solutions that support <strong>reliable, secure, and efficient digital
+infrastructures</strong>, including the application of next-generation networking technologies,
+digital forensics, cryptography, and data protection in cloud-based systems.
+</p>
+
+<p>
+Research outcomes are published in <strong>accredited national journals</strong> as well as
+<strong>reputable international journals</strong>.
+</p>
+
+<hr>
+
+<h3>📌 Expected Research Outputs</h3>
+<ol>
+  <li>Scientific articles presented at national and international seminars or conferences.</li>
+  <li>Development of textbooks or learning modules focused on computer networks and cybersecurity.</li>
+  <li>Registration of Intellectual Property Rights, including patents, copyrights, and network security software.</li>
+  <li>Development of system or application prototypes that support network security.</li>
+  <li>Establishment of research collaborations with government institutions, industry sectors, and other higher education institutions.</li>
+  <li>Community service programs through cybersecurity training and the enhancement of digital literacy.</li>
+</ol>
+<hr>
+
+<h3>📖 Terminology Definition</h3>
+
+<p>
+There are various interpretations of the terminology
+<strong>Network Technology and Cyber Security (NTCS)</strong>. Therefore, both can be defined
+as follows:
+</p>
+
+<h4>🌐 Network Technology</h4>
+<p>
+Network Technology is a discipline that studies how to connect multiple computer
+devices so they can exchange information and resources. Its scope includes hardware,
+software, transmission media, network structures, and communication rules (protocols).
+This enables collaboration, efficiency, and integration across various systems—both
+at local and global scales.
+</p>
+
+<h4>🔐 Cyber Security</h4>
+<p>
+Cyber Security refers to the practices and systems designed to protect digital assets
+and data from unauthorized access, disruption, or damage that may threaten the
+confidentiality, integrity, and availability of information. It encompasses a combination
+of technical strategies, procedures, and policies to effectively identify, prevent, and
+respond to cyber threats.
+</p>
+
+<hr>
+
 
 <hr>
 
@@ -69,7 +125,7 @@ chmod +x script.sh
 
 <h2>🌐 Website</h2>
 <ul>
-  <li><a href="https://yourwebsite.com" target="_blank">https://yourwebsite.com</a></li>
+  <li><a href="https://yourwebsite.com" target="_blank">https://lppm.purbaya.ac.id</a></li>
 </ul>
 
 <hr>
@@ -81,9 +137,14 @@ This project is part of a research and learning group focusing on
 </p>
 
 <ul>
-  <li>Group Name: <b>Applied Systems & Network Research Group</b></li>
-  <li>Institution: <b>Politeknik / University</b></li>
+  <li>Group Name: <b>Network Technology and Cyber Security Research
+Group ( NTCS)</b></li>
+  <li>Institution: <b>D3 Teknik Informatika | Politeknik Purbaya</b></li>
   <li>Focus Area:
     <ul>
-      <li>Network Securty</li>
-      <li
+<li>Computer Network Security</li>
+<li>Cryptography and Data Encryption</li>
+<li>Cloud Security and Hybrid Cloud</li>
+<li>Wireless Network Technologies</li>
+<li>Digital Forensics and Cyber Incident Investigation</li>
+<li>Information Security Risk Management</li>
