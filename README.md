@@ -21,14 +21,20 @@
 <h2>📌 Overview</h2>
 <p>
 This repository contains learning materials, scripts, and practical examples of
-<b>Shell Script Programming</b>. It focuses on automation, system administration,
-and task scheduling in Unix/Linux environments.
+<b>Shell Script Programming</b>. The focus is on automation, operating systems,
+and system administration in Unix/Linux environments.
 </p>
 
-<p>
-This project is suitable for students, lecturers, system administrators, and anyone
-who wants to master command-line automation efficiently.
-</p>
+<hr>
+
+<h2>🧪 Research Scope</h2>
+<ul>
+  <li>Operating Systems</li>
+  <li>Shell & Bash Automation</li>
+  <li>Computer Networks</li>
+  <li>Cyber Security</li>
+  <li>Digital Forensics</li>
+</ul>
 
 <hr>
 
@@ -53,50 +59,31 @@ who wants to master command-line automation efficiently.
 
 <hr>
 
-<h2>📥 Download</h2>
-<ul>
-  <li>Clone repository from GitHub</li>
-  <li>Download source code</li>
-  <li>Run scripts on Unix-based systems</li>
-</ul>
-
-<hr>
-
 <h2>🚀 Usage</h2>
-<p>
-Most scripts can be executed directly from the terminal.
-Make sure execution permission is enabled before running scripts.
-</p>
-
 <pre>
 chmod +x script.sh
 ./script.sh
 </pre>
 
-<p>
-Configuration can be modified directly inside the script files as needed.
-</p>
-
-<hr>
-
-<h2>🛠️ Tools & Technologies</h2>
-<ul>
-  <li>Bash / SH</li>
-  <li>GNU/Linux Utilities</li>
-  <li>CRON Scheduler</li>
-  <li>AWK, SED</li>
-</ul>
-
-<hr>
-
-<h2>🎓 Educational Purpose</h2>
-<p>
-This repository is intended for <b>educational and research purposes</b>.
-All scripts must be used responsibly.
-</p>
-
 <hr>
 
 <h2>🌐 Website</h2>
 <ul>
-  <
+  <li><a href="https://yourwebsite.com" target="_blank">https://yourwebsite.com</a></li>
+</ul>
+
+<hr>
+
+<h2>🔬 Research Group</h2>
+<p>
+This project is part of a research and learning group focusing on
+<b>Operating Systems, Computer Networks, and Cyber Security</b>.
+</p>
+
+<ul>
+  <li>Group Name: <b>Applied Systems & Network Research Group</b></li>
+  <li>Institution: <b>Politeknik / University</b></li>
+  <li>Focus Area:
+    <ul>
+      <li>Network Securty</li>
+      <li
